@@ -227,13 +227,10 @@ module Spec::Support::SharedExamples
       end
 
       describe '#call' do
-        let(:empty_parameters) do
-          RUBY_VERSION < '3.0.0' ? [{}] : no_args
-        end
         let(:expected_arguments) do
-          next empty_parameters if arguments.empty?
+          next no_args if arguments.empty?
 
-          RUBY_VERSION < '3.0.0' ? [*arguments, {}] : arguments
+          arguments
         end
         let(:return_value) do
           next { ok: true } unless examples_options.key?(:return_value)
@@ -268,16 +265,12 @@ module Spec::Support::SharedExamples
         end
 
         wrap_context 'when initialized with arguments' do
-          let(:expected_arguments) do
-            RUBY_VERSION < '3.0.0' ? [*arguments, {}] : arguments
-          end
-
           it 'should call the deferred method' do
             deferred.call(receiver)
 
             expect(receiver)
               .to have_received(method_name)
-              .with(*expected_arguments)
+              .with(*arguments)
           end
         end
 

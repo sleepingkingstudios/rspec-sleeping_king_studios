@@ -127,13 +127,9 @@ module RSpec::SleepingKingStudios::Matchers::Core
     # (see BaseMatcher#matches?)
     def matches? actual
       # :nocov:
-      if RUBY_VERSION < '3.0'
-        SleepingKingStudios::Tools::CoreTools.deprecate('DelegateMethodMatcher')
-      else
-        SleepingKingStudios::Tools::CoreTools
-          .new(deprecation_strategy: 'raise')
-          .deprecate('DelegateMethodMatcher')
-      end
+      SleepingKingStudios::Tools::CoreTools
+        .new(deprecation_strategy: 'raise')
+        .deprecate('DelegateMethodMatcher')
 
       super
 
