@@ -53,11 +53,10 @@ RSpec.describe RSpec::SleepingKingStudios::Sandbox do
 
     describe 'with a pattern that matches a file with erroring examples' do
       let(:files) do
-        # rubocop:disable Layout/LineLength
+        # rubocop:disable-next Layout/LineLength
         [
           'spec/rspec/sleeping_king_studios/sandbox/erroring_examples_spec.fixture.rb'
         ]
-        # rubocop:enable Layout/LineLength
       end
       let(:expected_output) { 'An error occurred while loading' }
       let(:expected_summary) do
@@ -70,11 +69,10 @@ RSpec.describe RSpec::SleepingKingStudios::Sandbox do
 
     describe 'with a pattern that matches a file with failing examples' do
       let(:files) do
-        # rubocop:disable Layout/LineLength
+        # rubocop:disable-next Layout/LineLength
         [
           'spec/rspec/sleeping_king_studios/sandbox/failing_examples_spec.fixture.rb'
         ]
-        # rubocop:enable Layout/LineLength
       end
       let(:expected_output) do
         <<~OUTPUT
@@ -101,11 +99,10 @@ RSpec.describe RSpec::SleepingKingStudios::Sandbox do
 
     describe 'with a pattern that matches a file with passing examples' do
       let(:files) do
-        # rubocop:disable Layout/LineLength
+        # rubocop:disable-next Layout/LineLength
         [
           'spec/rspec/sleeping_king_studios/sandbox/passing_examples_spec.fixture.rb'
         ]
-        # rubocop:enable Layout/LineLength
       end
       let(:expected_output) do
         <<~OUTPUT
@@ -131,11 +128,10 @@ RSpec.describe RSpec::SleepingKingStudios::Sandbox do
 
     describe 'with a pattern that matches multiple files' do
       let(:files) do
-        # rubocop:disable Layout/LineLength
+        # rubocop:disable-next Layout/LineLength
         [
           'spec/rspec/sleeping_king_studios/sandbox/*passing_examples_spec.fixture.rb'
         ]
-        # rubocop:enable Layout/LineLength
       end
       let(:expected_output) do
         <<~OUTPUT
@@ -166,12 +162,11 @@ RSpec.describe RSpec::SleepingKingStudios::Sandbox do
 
     describe 'with multiple file patterns' do
       let(:files) do
-        # rubocop:disable Layout/LineLength
+        # rubocop:disable-next Layout/LineLength
         [
           'spec/rspec/sleeping_king_studios/sandbox/more_passing_examples_spec.fixture.rb',
           'spec/rspec/sleeping_king_studios/sandbox/passing_examples_spec.fixture.rb'
         ]
-        # rubocop:enable Layout/LineLength
       end
       let(:expected_output) do
         <<~OUTPUT

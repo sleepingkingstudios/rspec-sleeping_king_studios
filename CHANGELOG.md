@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.9.0
+
+Dropped support for Ruby 3.2.
+
 ## 2.8.6
 
 Fixed `WrongScopeError` when calling the `Toolbelt` concern.

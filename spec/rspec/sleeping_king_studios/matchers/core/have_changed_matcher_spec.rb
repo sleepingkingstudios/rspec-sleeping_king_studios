@@ -574,10 +574,8 @@ RSpec.describe RSpec::SleepingKingStudios::Matchers::Core::HaveChangedMatcher do
         let(:error_message) do
           if RUBY_VERSION >= '3.4'
             /undefined method '-' for an instance of String/
-          elsif RUBY_VERSION >= '3.3'
+          else RUBY_VERSION >= '3.3'
             /undefined method `-' for an instance of String/
-          else
-            /undefined method `-' for #{changed_value.inspect}:String/
           end
         end
 
