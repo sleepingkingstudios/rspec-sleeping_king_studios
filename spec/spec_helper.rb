@@ -17,37 +17,10 @@ unless ENV['COVERAGE'] == 'false'
   # end
 end
 
-module Spec
-  class GemVersion
-    include Comparable
+# Isolated namespace for defining spec-only or transient objects.
+module Spec; end
 
-    def initialize(version)
-      @segments = version.split('.').map do |str|
-        str.to_i.to_s == str ? str.to_i : str
-      end
-    end
-
-    def <=>(other)
-      other = GemVersion.new(other) if other.is_a?(String)
-
-      segments
-        .zip(other.segments)
-        .map { |u, v| u <=> v }
-        .find(&:nonzero?) || 0
-    end
-
-    protected
-
-    attr_reader :segments
-  end
-
-  RSPEC_VERSION = Spec::GemVersion.new(RSpec::Version::STRING)
-end
-
-# @todo: v2.9 Remove conditional check, require Tools version 1.3 or above.
-if SleepingKingStudios::Tools.method_defined?(:initializer)
-  SleepingKingStudios::Tools.initializer.call
-end
+SleepingKingStudios::Tools.initializer.call
 
 # Require Factories, Custom Matchers, &c
 support_path = File.join(__dir__, '/support/**/*.rb')
