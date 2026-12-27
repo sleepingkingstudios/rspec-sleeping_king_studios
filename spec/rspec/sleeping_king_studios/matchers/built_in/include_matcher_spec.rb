@@ -72,7 +72,7 @@ RSpec.describe RSpec::SleepingKingStudios::Matchers::BuiltIn::IncludeMatcher do
           config.allow_empty_include_matchers = prior_value
         end
 
-        # :nocov:
+        # simplecov:disable
         if RSpec::Expectations::Version::STRING < '3.12.2'
           it 'should not raise an error' do
             expect { described_class.new }.not_to raise_error
@@ -85,7 +85,7 @@ RSpec.describe RSpec::SleepingKingStudios::Matchers::BuiltIn::IncludeMatcher do
             )
           end
         end
-        # :nocov:
+        # simplecov:enable
       end
 
       context 'when the configuration option is set to false' do

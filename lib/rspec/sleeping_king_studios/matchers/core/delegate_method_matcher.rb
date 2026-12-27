@@ -126,7 +126,6 @@ module RSpec::SleepingKingStudios::Matchers::Core
 
     # (see BaseMatcher#matches?)
     def matches? actual
-      # :nocov:
       SleepingKingStudios::Tools::CoreTools
         .new(deprecation_strategy: 'raise')
         .deprecate('DelegateMethodMatcher')

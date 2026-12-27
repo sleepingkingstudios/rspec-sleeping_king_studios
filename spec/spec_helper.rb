@@ -6,6 +6,17 @@ require 'byebug'
 require 'sleeping_king_studios/tools'
 require 'rspec/sleeping_king_studios'
 
+unless ENV['COVERAGE'] == 'false'
+  require 'simplecov'
+
+  # Disabled due to legacy spec file tests (see directory for
+  # spec/rspec/sleeping_king_studios/examples).
+  #
+  # SimpleCov.start do
+  #   remove_filter(%r{\A(test|features|spec|autotest)/})
+  # end
+end
+
 module Spec
   class GemVersion
     include Comparable
