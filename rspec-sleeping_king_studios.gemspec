@@ -29,5 +29,5 @@ Gem::Specification.new do |gem|
 
   gem.add_dependency 'hashdiff',                    '~> 1.1'
   gem.add_dependency 'rspec',                       '~> 3.4'
-  gem.add_dependency 'sleeping_king_studios-tools', '~> 1.2'
+  gem.add_dependency 'sleeping_king_studios-tools', '~> 1.3'
 end
