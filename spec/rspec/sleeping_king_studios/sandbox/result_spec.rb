@@ -27,7 +27,7 @@ RSpec.describe RSpec::SleepingKingStudios::Sandbox::Result do
   let(:errors) { '' }
   let(:status) { 0 }
   let(:json) do
-    # rubocop:disable Layout/LineLength
+    # rubocop:disable-next Layout/LineLength
     {
       'examples'     => [
         {
@@ -45,7 +45,6 @@ RSpec.describe RSpec::SleepingKingStudios::Sandbox::Result do
       ],
       'summary_line' => '3 examples, 0 failures'
     }
-    # rubocop:enable Layout/LineLength
   end
 
   describe '#errors' do

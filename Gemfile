@@ -16,8 +16,8 @@ group :development, :test do
 
   gem 'cucumber',      '~> 3.1'
   gem 'rspec',         '~> 3.13'
-  gem 'rubocop',       '~> 1.89'
-  gem 'rubocop-rspec', '~> 3.10'
+  gem 'rubocop',       '~> 1.93'
+  gem 'rubocop-rspec', '~> 3.11'
   gem 'simplecov',     '~> 0.22'
 end
 
@@ -30,7 +30,7 @@ group :docs do
   # Use Kramdown to parse GFM-dialect Markdown.
   gem 'kramdown-parser-gfm', '~> 1.1'
 
-  gem 'sleeping_king_studios-docs', '~> 0.2', '>= 0.2.1'
+  gem 'sleeping_king_studios-docs', '~> 0.2.0', '>= 0.2.1'
   gem 'webrick', '~> 1.8' # Use Webrick as local content server.
   gem 'yard', '~> 0.9', require: false
 end
