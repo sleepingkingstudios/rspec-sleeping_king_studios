@@ -18,7 +18,7 @@ defaults:
     type: 'pages'
   values:
     encoding: 'utf-8'
-    layout: 'default'
+    layout: 'page'
     title: 'RSpec::SleepingKingStudios'
 exclude:
   - /vendor

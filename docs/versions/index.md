@@ -1,7 +1,7 @@
 ---
 breadcrumbs:
   - name: Documentation
-    path: '../'
+    path: '/'
 ---
 
 # Versions
@@ -12,5 +12,3 @@ For more information on release versions, see the [Changelog](https://github.com
 {% for version in versions %}
 - [Version {{ version }}]({{site.baseurl}}/versions/{{version}})
 {%- endfor %}
-
-{% include breadcrumbs.md %}

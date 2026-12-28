@@ -1,7 +1,4 @@
 ---
-breadcrumbs:
-  - name: Documentation
-    path: './'
 ---
 
 # RSpec::SleepingKingStudios
