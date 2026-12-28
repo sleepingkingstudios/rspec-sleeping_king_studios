@@ -1,11 +1,11 @@
 ---
 breadcrumbs:
   - name: Documentation
-    path: '../../../'
+    path: '/'
   - name: Versions
-    path: '../../'
+    path: '/versions'
   - name: '2.8.2'
-    path: '../'
+    path: '/versions/2.8.2'
 version: '2.8.2'
 ---
 
@@ -14,5 +14,3 @@ version: '2.8.2'
 # RSpec::SleepingKingStudios Reference
 
 {% include reference/namespace.md label=false namespace=root_namespace %}
-
-{% include breadcrumbs.md %}

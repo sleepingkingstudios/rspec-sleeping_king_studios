@@ -1,7 +1,7 @@
 ---
 breadcrumbs:
   - name: Documentation
-    path: '../'
+    path: '/'
 ---
 
 # Deferred Examples
@@ -262,5 +262,3 @@ config.after(:example) do |example|
   STDERR.puts path
 end
 ```
-
-{% include breadcrumbs.md %}

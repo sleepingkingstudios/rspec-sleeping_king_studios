@@ -10,19 +10,30 @@ collections:
     output: false
   namespaces:
     output: false
+  versions:
+    output: false
 defaults:
 - scope:
     path: ''
     type: 'pages'
   values:
     encoding: 'utf-8'
-    layout: 'default'
+    layout: 'page'
     title: 'RSpec::SleepingKingStudios'
+exclude:
+  - /vendor
+markdown: kramdown
+
+# Project Configuration
+project_metadata:
+  description:    A library providing tools for writing and running RSpec tests.
+  name:           RSpec::SleepingKingStudios
+  repository_url: https://github.com/sleepingkingstudios/rspec-sleeping_king_studios
+
+# Theme Configuration
+theme: jekyll-theme-dinky
 description: |
-  Library providing tools for writing and running RSpec tests.
+  A library providing tools for writing and running RSpec tests.
 github:
   repository_url: https://github.com/sleepingkingstudios/rspec-sleeping_king_studios
-markdown: kramdown
-repository: sleepingkingstudios/rspec-sleeping_king_studios
-theme: jekyll-theme-dinky
-title: RSpec
+title: 'RSpec::SleepingKingStudios'

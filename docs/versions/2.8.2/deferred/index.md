@@ -1,11 +1,11 @@
 ---
 breadcrumbs:
   - name: Documentation
-    path: '../../../'
+    path: '/'
   - name: Versions
-    path: '../../'
+    path: '/versions'
   - name: '2.8.2'
-    path: '../'
+    path: '/versions/2.8.2'
 ---
 
 # Deferred Examples
@@ -266,5 +266,3 @@ config.after(:example) do |example|
   STDERR.puts path
 end
 ```
-
-{% include breadcrumbs.md %}
