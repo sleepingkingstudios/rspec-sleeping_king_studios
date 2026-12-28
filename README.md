@@ -24,7 +24,7 @@ inherit_gem:
 
 RSpec::SleepingKingStudios is tested against the following dependencies:
 
-- Ruby (MRI) 3.3 through 4.0
+- Ruby (MRI) 3.3 through 4.1
 - RSpec versions 3.9 through 3.13
 - ActiveModel versions 7.2 through 8.1
 

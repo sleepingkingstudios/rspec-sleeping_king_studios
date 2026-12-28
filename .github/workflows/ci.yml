@@ -27,6 +27,7 @@ jobs:
           - '3.3'
           - '3.4'
           - '4.0'
+          - '4.1'
         include:
           - gemfile: activemodel_7_2
             ruby-version: '3.3'

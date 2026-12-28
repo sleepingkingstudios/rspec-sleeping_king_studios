@@ -11,7 +11,7 @@ gem 'cuprum-cli', '~> 0.1'
 group :development, :test do
   gem 'appraisal', '~> 2.5'
   gem 'aruba',     '~> 0.14'
-  gem 'byebug',    '~> 11.1'
+  gem 'byebug',    '>= 12', '< 14'
   gem 'readline'
 
   gem 'cucumber',      '~> 3.1'
@@ -26,6 +26,10 @@ group :docs do
 
   gem 'jekyll', '~> 4.3'
   gem 'jekyll-theme-dinky', '~> 0.2'
+
+  if RUBY_VERSION >= '4.1'
+    gem 'eventmachine', git: 'https://github.com/eventmachine/eventmachine'
+  end
 
   # Use Kramdown to parse GFM-dialect Markdown.
   gem 'kramdown-parser-gfm', '~> 1.1'
