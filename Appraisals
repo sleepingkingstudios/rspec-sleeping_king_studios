@@ -62,32 +62,6 @@ appraise 'rspec-edge' do
     end
 end
 
-appraise 'activemodel-6-1' do
-  gem 'activemodel', '~> 6.1.0'
-  gem 'concurrent-ruby', '1.3.4'
-
-  group :development, :test do
-    gem 'rspec', '~> 3.13.0'
-  end
-end
-
-appraise 'activemodel-7-0' do
-  gem 'activemodel', '~> 7.0.0'
-  gem 'concurrent-ruby', '1.3.4'
-
-  group :development, :test do
-    gem 'rspec', '~> 3.13.0'
-  end
-end
-
-appraise 'activemodel-7-1' do
-  gem 'activemodel', '~> 7.1.0'
-
-  group :development, :test do
-    gem 'rspec', '~> 3.13.0'
-  end
-end
-
 appraise 'activemodel-7-2' do
   gem 'activemodel', '~> 7.1.0'
 
